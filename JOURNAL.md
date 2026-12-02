@@ -34,7 +34,7 @@ I am brand new to everything in hardware, Half Life is the first time I've ever 
 
 Which pin is VCC and which one is GND?  Do I have to add in the glass panel by myself? If I don't, will I not have one? Do I need a glass panel? What's a LiPo? What parts do I need?
 
-Thus, I spent one hour with my father looking through the OLED screen guide and just... orienting myself.
+Thus, I spent one hour with my father looking through the OLED screen guide and just... orienting myself. 
 
 ![Screenshot 2026-10-31 at 3.01.01 PM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/4abddaa2ec6265820c60753dfd034ead55f0cb733e714629dd7cc08fab643b15.png)
 
@@ -50,18 +50,18 @@ Tl;dr: I know what to do now. Finishing the schematic next time.
 
 **1.5h**
 
-# October 31st (2): Drawing the Schematic
+# October 31st (2): Drawing the Schematic 
 
 3rd time in my entire life using KiCad schematic editor. I feel quite comfortable now!
 
-The only issues I ran into were some confusion on how draw  the capacitors and resistors.
+The only issues I ran into were some confusion on how draw  the capacitors and resistors. 
 
 At first, I thought the guide was saying to add symbols called 100 nF, 10 µF, and 4.7 kΩ pull-up, then I realized after googling how to add them in that I have to add symbols called C and R and change the text value. Once I realized how to properly add them, I then tried connected the capacitors to the OLED. Because of the wording in the guide, and my inexperience, it came out in an... interesting way:
 
 ![Screenshot 2026-10-31 at 5.12.26 PM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/7e9e7b135338a185757c61dc25a5c7b55e83261347eea9795d82d7d98d980510.png)
 Something about this looked wrong, so I ran it through Gemini to see if I did it right. Lo and behold, it wasn't, but it explained how to properly connect them and I understood and wired the resistors the same way.
 
-Also, since I added buttons as part of my own design, I was not sure at all how to wire them, but I used the ones I wired on my week 1 project, [Starbie](https://github.com/mithrasagar123-coder/starbie/blob/main/README.md), as reference.
+Also, since I added buttons as part of my own design, I was not sure at all how to wire them, but I used the ones I wired on my week 1 project, [Starbie](https://github.com/mithrasagar123-coder/starbie/blob/main/README.md), as reference. 
 
 And voila, I was done! Spent a couple extra minutes to organize it all together too.
 
@@ -77,7 +77,7 @@ Tl;dr: Finished drawing the schematic. It's all good.
 
 # October 31st (3): Footprint Hunt
 
-Just came back from trick or treating. Happy Halloween, dear reviewers.
+Just came back from trick or treating. Happy Halloween, dear reviewers. 
 
 I assigned footprints to all my parts... which actually most of the time logged because I couldn't find the footprint for Kailh Choc Low-Profile Switches 😭. It was with the Hackclub footprints, which I didn't realize until I checked the footprints of my past projects. I was looking for it in the Button Switch Keyboard area.
 
@@ -104,12 +104,12 @@ Tl;dr: Assigned footprints and uploaded parts to PCB editor.
 First off, I looked at my design again and made a few changes:
 1. I added the PCB edge, which I forgot to do last night. I gave it a nice rounded rectangle shape.
 2. I moved the resistors and capacitors to the middle, so it's as close as possible to the microcontroller and OLED screen.
-3. I swapped the positions of the microcontroller and OLED because I realized the USB port was trapped in the middle.
+3. I swapped the positions of the microcontroller and OLED because I realized the USB port was trapped in the middle. 
 4. Moved the mounting holes so they're flush against the edges to keep things compact.
 
 ![Screenshot 2026-11-01 at 11.05.23 AM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/f8aee9fe294c2c8c66362b53ebdbada816eeaa2473bf7e78121f52ae9bbc0994.png)
 
-But even after this, I still wasn't happy. There was still a lot of extra space between the microcontroller and the OLED screen. I wanted to reduce that space as much as possible, because big PCBs are expensive (and I've been going over my tier funding for every single week).
+But even after this, I still wasn't happy. There was still a lot of extra space between the microcontroller and the OLED screen. I wanted to reduce that space as much as possible, because big PCBs are expensive (and I've been going over my tier funding for every single week). 
 
 So I thought, what if I move 2 switches to the other edge of the board? But this would make wiring more difficult, so  I went back to my schematic to move things around. While I was doing this, I realized I never put in the blue X's on unused pins, which I'm really glad I caught now.
 
@@ -135,12 +135,12 @@ After that, I routed everything else on B.cu layer, which was luckily much more 
 
 Next was the GND fill zone (which I had to google how to do) and then I ran the DRC which came back for no warnings, except these two:
 ![Screenshot 2026-11-01 at 1.30.51 PM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/ce56ed69b2c77be3246f21b3c0e92c79ba29b07ccf3e64f2e424ccaf6c7d444f.png)
-
-I ignored them because I remember doing the same thing in week 1 when i got those same errors. Hope it's not an issue.
+ 
+I ignored them because I remember doing the same thing in week 1 when i got those same errors. Hope it's not an issue. 
 
 Last but not least, added some silk screen art. Very important. Also the 3D model files (i had to download one for the display).
 
-Final board :
+Final board : 
 
 ![Screenshot 2026-11-01 at 3.54.58 PM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/a25f04e53b72e7d9aaaf926658fe3fbece9cc3e5ffaa88c97545eaec7d513f23.png)
 
@@ -159,10 +159,11 @@ Before I moved on to coding and what-not I realized that I didn't any artwork on
 So I fixed that!
 ![Screenshot 2026-11-01 at 4.37.35 PM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/3fe21c2ea3f107b7d9d5c5c94a7f0ad28c6baef4fd32b9173b28bfcdd299e94f.png)
 
-While I sat down to begin coding, I realized while defining the pins in the code I actually made a MAJOR mistake. In the schematic I actually used XIAO-ESP32-**S**3 instead of XIAO-ESP32-**C**3... So I had to redo part of my schematic and fix the wiring accordingly. It was a little agonizing, but I went back and updated both my schematic, routing, and 3D models:
+While I sat down to begin coding, I realized while defining the pins in the code I actually made a MAJOR mistake. In the schematic I actually used XIAO-ESP32-**S**3 instead of XIAO-ESP32-**C**3... So I had to redo part of my schematic and fix the wiring accordingly. It was a little agonizing, but I went back and updated both my schematic, routing, and 3D models: 
 ![Screenshot 2026-11-01 at 7.38.00 PM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/1e62ada3705a6e933ba7bff978a9f09709588062f7bc193f6be6aa7ab0351399.png)
 ![Screenshot 2026-11-01 at 7.38.43 PM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/d91f68f120800cb0504d12a7b314437fd5f501d1f9c1bf346748cebb3aa7cada.png)
 ![Screenshot 2026-11-01 at 7.41.28 PM](https://halflife.hackclub-assets.com/sessions/UVNqyKra78p0fx3PyRp3K6pDIBVtreMb/015572aaca22759e2f0f46a8a0ce1ff52dcc6a3b41db9afa6cab06d134590628.png)
+
 
 ## Code
 Now that there's one near-disastrous hurdle out of the way, it was time to actually code!
@@ -234,19 +235,20 @@ And this deals with the transitions between different modes:
           // Transition rule: Focus -> Short Break
           currentState = SHORT_BREAK;
           timeRemaining = SHORT_DURATION;
-        }
+        } 
         else if (currentState == SHORT_BREAK) {
           // Transition rule: Short Break -> Focus Mode
           currentState = FOCUS;
           timeRemaining = FOCUS_DURATION;
-        }
+        } 
         else if (currentState == LONG_BREAK) {
           // Transition rule: Long break stops entirely and returns to standard state
           currentState = IDLE;
         }
       }
 ```
-There's still more to the code, of course, but I'm not going to explain each individual line.
+There's still more to the code, of course, but I'm not going to explain each individual line. 
+
 
 ## Keycaps
 
