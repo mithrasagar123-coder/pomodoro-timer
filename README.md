@@ -41,7 +41,8 @@ View the entire thing at [sketch_pomodorotimer.ino](https://github.com/mithrasag
 
 ## Keycaps
 
-To be printed and placed on the buttons:
+[CAD keycaps](https://cad.onshape.com/documents/ab112cbc5a91f1c10d4562e6/w/bcf4ef8833fcb953562da7e3/e/32308799373955731fdefced?renderMode=0&uiState=6b22f9e1fb4a44fc8b50fc9c) to be printed and placed on the buttons:
+
 <img width="718" height="543" alt="Keycaps" src="https://github.com/user-attachments/assets/411ffca9-9660-4f86-a608-9a08b0d792c8" />
 
 
